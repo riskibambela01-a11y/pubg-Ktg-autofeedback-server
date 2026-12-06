@@ -229,7 +229,7 @@ export default async function handler(req, res) {
     "╚═══━━━─── • ───━━━═══╝\n" +
     "🏆PUBG GLOBAL 🏆\n" +
     "🔥 AUTO FEEDBACK 🔥\n" +
-    "🦠 Bahan: BRUTAL V1 \n" +
+    "🦠 Bahan: SKIN MODE \n" +
     htmlEscape(pubgDisplay) +
     "\n" +
     "👤 Nickname: " +
